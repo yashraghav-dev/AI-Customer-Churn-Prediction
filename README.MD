@@ -76,14 +76,18 @@ Displays predicted churn, high-risk customer segments, churn probabilities, and 
 
 ## Machine Learning Model Performance
 
-Add the verified final test-set model metrics here:
+The final model was evaluated using a held-out test dataset.
 
-- Best Model: To be added
-- Accuracy: To be added
-- Precision: To be added
-- Recall: To be added
-- F1-Score: To be added
-- ROC-AUC: To be added
+| Evaluation Metric | Result              |
+| ----------------- | ------------------- |
+| Best Model        | Logistic Regression |
+| Accuracy          | 80.55%              |
+| Precision         | 55.88%              |
+| Recall            | 60.40%              |
+| F1-Score          | 58.05%              |
+| ROC-AUC           | 84.20%              |
+
+These metrics are reported in `Report/final_model_test_results.csv`.
 
 ## Business Impact
 
