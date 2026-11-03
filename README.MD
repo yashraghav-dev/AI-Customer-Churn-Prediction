@@ -26,6 +26,7 @@ The project combines Python, machine learning, explainable AI (SHAP), and Power 
 - Jupyter Notebook
 - VS Code
 - Git and GitHub
+  SQLite and SQL
 
 ## Project Workflow
 
@@ -52,6 +53,20 @@ Analyzes customer churn across tenure groups, internet services, billing prefere
 
 Displays predicted churn, high-risk customer segments, churn probabilities, and customer-level predictions.
 
+## Power BI Dashboard Screenshots
+
+### 1. Executive Overview
+
+![Executive Overview](ScreenShot/executive_overview.png)
+
+### 2. Customer Segmentation
+
+![Customer Segmentation](ScreenShot/customer_segmentation.png)
+
+### 3. AI Customer Risk Analysis
+
+![AI Customer Risk Analysis](ScreenShot/ai_risk_analysis.png)
+
 ## Key Insights
 
 - Approximately 26.54% of customers in the dataset have churned.
@@ -73,6 +88,49 @@ Add the verified final test-set model metrics here:
 ## Business Impact
 
 This project demonstrates how machine learning and business intelligence can support customer retention analysis and help prioritize customers for follow-up.
+
+## SQL Customer Churn Analysis
+
+This project includes SQL-based customer churn analysis using SQLite.
+
+### SQL Techniques Used
+
+- SQL aggregation using `COUNT()`, `SUM()`, and `ROUND()`
+- Conditional analysis using `CASE WHEN`
+- Customer segmentation using `GROUP BY`
+- Common Table Expressions (CTEs)
+- Window functions using `DENSE_RANK()`
+- Customer risk segmentation
+
+### Key SQL Findings
+
+- **Total customers:** 7,043
+- **Churned customers:** 1,869
+- **Overall churn rate:** 26.54%
+- **Month-to-month contract churn rate:** 42.71%
+- **One-year contract churn rate:** 11.27%
+- **Two-year contract churn rate:** 2.83%
+
+### Rule-Based Customer Risk Segmentation
+
+| Risk Category | Customers | Churn Rate |
+| ------------- | --------: | ---------: |
+| High Risk     |       860 |     69.19% |
+| Medium Risk   |     3,494 |     31.17% |
+| Low Risk      |     2,689 |      6.88% |
+
+These risk categories are based on SQL business rules and are separate from machine learning predictions.
+
+### SQL Project Files
+
+- `Sql/01_customer_churn_analysis.sql` — SQL queries for customer churn analysis.
+- `Sql/create_database.py` — Creates the SQLite database from the cleaned customer dataset.
+
+The SQLite database can be recreated locally by running:
+
+```bash
+python Sql/create_database.py
+```
 
 ## Author
 

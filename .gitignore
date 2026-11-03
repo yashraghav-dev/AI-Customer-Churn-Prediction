@@ -37,3 +37,8 @@ Thumbs.db
 
 # Local backups
 *.bak
+# Generated SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
