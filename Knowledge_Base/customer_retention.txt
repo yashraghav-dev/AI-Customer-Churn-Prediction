@@ -1,0 +1,27 @@
+CUSTOMER RETENTION STRATEGIES
+
+High-risk customers:
+- Conduct proactive customer outreach.
+- Identify service and billing concerns.
+- Offer eligible personalized retention benefits.
+- Assign dedicated customer support when appropriate.
+
+Low-risk customers:
+- Maintain regular customer engagement.
+- Provide loyalty rewards where eligible.
+- Monitor customer satisfaction.
+- Avoid unnecessary retention discounts.
+
+Long-term customers:
+- Recognize customer loyalty.
+- Provide suitable renewal benefits.
+- Recommend relevant service upgrades.
+
+New customers:
+- Improve onboarding experience.
+- Provide product and service guidance.
+- Conduct early satisfaction checks.
+
+Retention performance should be measured using
+churn rate, retention rate, customer satisfaction
+and customer lifetime value.

@@ -42,3 +42,39 @@ Thumbs.db
 *.db-journal
 *.db-wal
 *.db-shm
+
+.env
+__pycache__/
+*.pyc
+# Environment and secrets
+.venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+.venv-*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Application backups
+app_backup*.py
+app_before*.py
+app_broken_ui.py
+app_old_backup.py
+
+# Generated files
+*.log
+Report/AI_RAG_Retention_Report.txt
+
+/Knowledge_Base/app.py

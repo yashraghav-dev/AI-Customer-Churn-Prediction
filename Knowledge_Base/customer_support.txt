@@ -1,0 +1,23 @@
+CUSTOMER SUPPORT STRATEGIES
+
+Respond promptly to customer complaints.
+
+Investigate recurring internet connectivity
+and service performance issues.
+
+Provide technical assistance based on the
+customer's actual service configuration.
+
+Resolve billing disputes transparently.
+
+Follow up after complaint resolution to confirm
+customer satisfaction.
+
+Escalate unresolved technical problems to the
+appropriate support team.
+
+Provide proactive support for customers showing
+high predicted churn risk.
+
+Measure support effectiveness using customer
+satisfaction, resolution time and repeat complaints.

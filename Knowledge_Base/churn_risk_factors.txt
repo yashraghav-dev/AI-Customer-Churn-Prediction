@@ -1,0 +1,34 @@
+CUSTOMER CHURN RISK FACTORS
+
+Contract:
+Month-to-month contracts may indicate lower
+customer commitment. Offer suitable long-term
+contract options without pressuring customers.
+
+Tenure:
+Customers with shorter tenure may require
+additional onboarding and engagement.
+
+Monthly Charges:
+High monthly charges may indicate pricing concerns.
+Review affordability and plan suitability.
+
+Total Charges:
+Review historical billing and service usage
+before recommending pricing changes.
+
+Internet Service:
+Investigate service quality, network reliability
+and customer satisfaction.
+
+Technical Support:
+Offer appropriate technical assistance and
+resolve recurring service complaints.
+
+Payment Method:
+Provide convenient and secure payment options.
+
+SHAP contributions explain model predictions.
+They do not establish causal relationships.
+Verify actual customer circumstances before
+taking retention actions.

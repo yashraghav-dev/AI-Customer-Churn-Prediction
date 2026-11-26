@@ -1,0 +1,36 @@
+DEMONSTRATION BUSINESS POLICIES
+
+These are sample policies for an AI portfolio
+project, not official company policies.
+
+CHURN CLASSIFICATION:
+Probability below 0.55: Low Risk.
+Probability at or above 0.55: High Risk.
+
+RETENTION POLICY:
+High-risk customers may receive prioritized outreach.
+Low-risk customers receive routine engagement.
+
+DISCOUNT POLICY:
+Discounts require eligibility checks and approval.
+The AI must not promise unauthorized discounts.
+
+DATA PRIVACY:
+Do not disclose confidential customer information.
+Do not expose API keys or personal identifiers.
+
+FAIRNESS:
+Do not discriminate based on gender, age or
+other protected characteristics.
+
+AI GOVERNANCE:
+Machine learning generates churn predictions.
+SHAP explains model feature contributions.
+RAG retrieves relevant business knowledge.
+The LLM generates evidence-based recommendations.
+
+AI recommendations require human review before
+significant business decisions.
+
+Do not invent policies, customer details or
+unsupported business claims.
