@@ -1,3 +1,4 @@
+# python -m py_compile app.pyfrom concurrent.futures import ThreadPoolExecutor
 from concurrent.futures import ThreadPoolExecutor
 from Src.pdf_generator import generate_pdf
 
@@ -75,10 +76,48 @@ st.html("""
     border-right: 1px solid #263449;
 }
 
+# [data-testid="stSidebarUserContent"] {
+#     padding-top: 0.5rem;
+# }
+# [data-testid="stSidebarUserContent"] {
+#     padding-top: 0rem !important;
+# }
+
+# [data-testid="stSidebar"] .block-container {
+#     padding-top: 0.5rem !important;
+# }
+
+# [data-testid="stSidebarHeader"] {
+#     padding-bottom: 0rem !important;
+#     margin-bottom: 0rem !important;
+# }
+/* Compact sidebar layout */
+
 [data-testid="stSidebarUserContent"] {
-    padding-top: 0.5rem;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
 }
 
+[data-testid="stSidebarHeader"] {
+    height: 35px !important;
+    min-height: 35px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+[data-testid="stSidebar"] .block-container {
+    padding-top: 0 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 0.6rem !important;
+}
+
+[data-testid="stSidebar"] hr {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+}
 [data-testid="stSidebar"] h1 {
     font-size: 20px;
 }
@@ -121,10 +160,17 @@ st.html("""
 
 /* DASHBOARD BODY */
 
+# .st-key-dashboard_body {
+#     height: max(300px, calc(100dvh - 235px));
+#     min-height: 300px;
+#     min-width: 0;
+#     box-sizing: border-box;
+# }
 .st-key-dashboard_body {
-    height: max(300px, calc(100dvh - 235px));
-    min-height: 300px;
+    width: 100%;
     min-width: 0;
+    height: auto;
+    overflow: visible;
     box-sizing: border-box;
 }
 
@@ -529,22 +575,44 @@ def generate_ai_response(
 # =====================================
 
 
-def style_chart(fig, height=360):
+# def style_chart(fig, height=360):
+
+#     fig.update_layout(
+#         template="plotly_dark",
+#         paper_bgcolor="#162237",
+#         plot_bgcolor="#162237",
+#         autosize=True,
+#         height=height,
+#         font=dict(family="Arial", color="#E2E8F0", size=13),
+#         margin=dict(l=30, r=30, t=50, b=55),
+#         legend=dict(orientation="h", yanchor="top", y=-0.08, xanchor="center", x=0.5),
+#         transition=dict(duration=0),
+#     )
+
+#     return fig
+def style_chart(fig, height=350):
 
     fig.update_layout(
         template="plotly_dark",
         paper_bgcolor="#162237",
         plot_bgcolor="#162237",
-        autosize=True,
         height=height,
-        font=dict(family="Arial", color="#E2E8F0", size=13),
-        margin=dict(l=30, r=30, t=50, b=55),
-        legend=dict(orientation="h", yanchor="top", y=-0.08, xanchor="center", x=0.5),
-        transition=dict(duration=0),
+        autosize=True,
+        font=dict(
+            family="Arial",
+            size=12,
+            color="#E2E8F0"
+        ),
+        margin=dict(
+            l=20,
+            r=20,
+            t=35,
+            b=40
+        ),
+        transition=dict(duration=0)
     )
 
     return fig
-
 
 # =====================================
 # CUSTOMER PROBABILITY GAUGE
@@ -679,7 +747,7 @@ st.html("""
 # 12. DASHBOARD CONTENT CONTAINER
 # =====================================
 
-with st.container(height=650, border=False, key="dashboard_body"):
+with st.container(border=False, key="dashboard_body"):
 
     # =================================
     # PAGE 1: OVERVIEW
